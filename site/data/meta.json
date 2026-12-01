@@ -1,10 +1,7 @@
 {
- "updated_utc": "2026-11-28T01:46:49Z",
- "last_trading_day": "2026-11-27",
+ "updated_utc": "2026-12-01T07:09:15Z",
+ "last_trading_day": "2026-11-30",
  "recent_fetch_errors": {
-  "2026-11-23": {
-   "mcx": "MCX 2026-11-23: HTTP 403"
-  },
   "2026-11-24": {
    "nse_cm": "https://archives.nseindia.com/archives/equities/mkt/MA241126.csv -> HTTP 404",
    "nse_fo": "https://archives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261124_F_0000.csv.zip -> HTTP 404",
@@ -20,6 +17,9 @@
   },
   "2026-11-27": {
    "mcx": "MCX 2026-11-27: HTTP 403"
+  },
+  "2026-11-30": {
+   "mcx": "MCX 2026-11-30: HTTP 403"
   }
  },
  "segments": {
