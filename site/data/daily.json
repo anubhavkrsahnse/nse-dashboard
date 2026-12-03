@@ -14929,11 +14929,6 @@
     "electricity": 0.53,
     "natgas": 99.08
    },
-   "_errors": {
-    "mcx": "MCX 2026-12-02: HTTP 403",
-    "nse_rfq": "NSE RFQ rfqtrades_listed: HTTP 403",
-    "nse_egr": "NSE EGR: HTTP 403"
-   },
    "nse_fo": 9758415.88,
    "bse_fo": 23895445.65,
    "share_cm": 90.94,
@@ -14943,7 +14938,12 @@
    "share_stk_optp": 100.0,
    "share_idx_optp": 28.17,
    "share_optp": 28.85,
-   "share_fo": 29.0
+   "share_fo": 29.0,
+   "_errors": {
+    "mcx": "MCX 2026-12-02: HTTP 403",
+    "nse_rfq": "NSE RFQ rfqtrades_listed: HTTP 403",
+    "nse_egr": "NSE EGR: HTTP 403"
+   }
   }
  }
 }
