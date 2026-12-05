@@ -14967,9 +14967,6 @@
    "rfq_trades": 15077,
    "obpp_turnover": null,
    "egr_turnover": 0.6892,
-   "_errors": {
-    "mcx": "MCX 2026-12-03: HTTP 403"
-   },
    "nse_fo": 10437690.75,
    "bse_fo": 87065428.19,
    "share_cm": 91.57,
@@ -14979,7 +14976,44 @@
    "share_stk_optp": 100.0,
    "share_idx_optp": 10.35,
    "share_optp": 10.64,
-   "share_fo": 10.7
+   "share_fo": 10.7,
+   "_errors": {
+    "mcx": "MCX 2026-12-03: HTTP 403"
+   }
+  },
+  "2026-12-04": {
+   "nse_cm": 115178.85,
+   "nse_stk_fut": 64553.48735601999,
+   "nse_idx_fut": 26247.39577475,
+   "nse_fut": 90800.88313076999,
+   "nse_stk_optp": 371367.29795534,
+   "nse_idx_optp": 22773911.808190525,
+   "nse_optp": 23145279.106145866,
+   "bse_cm": 8650.7780007,
+   "bse_stk_fut": 0.341447375,
+   "bse_idx_fut": 258.791445425,
+   "bse_fut": 259.1328928,
+   "bse_stk_optp": 0.15072575,
+   "bse_idx_optp": 3344519.61585355,
+   "bse_optp": 3344519.7665792997,
+   "rfq_turnover": 13530.99,
+   "rfq_trades": 15077,
+   "obpp_turnover": null,
+   "egr_turnover": 0.6892,
+   "_errors": {
+    "nse_com": "NSE COM 2026-12-04: File is not a zip file",
+    "mcx": "MCX 2026-12-04: HTTP 403"
+   },
+   "nse_fo": 23236079.99,
+   "bse_fo": 3344778.9,
+   "share_cm": 93.01,
+   "share_stk_fut": 100.0,
+   "share_idx_fut": 99.02,
+   "share_fut": 99.72,
+   "share_stk_optp": 100.0,
+   "share_idx_optp": 87.19,
+   "share_optp": 87.37,
+   "share_fo": 87.42
   }
  }
 }
