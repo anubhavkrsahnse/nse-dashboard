@@ -14883,10 +14883,10 @@
     "electricity": 0.31,
     "natgas": 109.67
    },
-   "rfq_turnover": 13530.99,
-   "rfq_trades": 15077,
+   "rfq_turnover": 57.88,
+   "rfq_trades": 8019,
    "obpp_turnover": null,
-   "egr_turnover": 0.6892,
+   "egr_turnover": 0.0027,
    "nse_fo": 76708221.44,
    "bse_fo": 4944734.17,
    "share_cm": 92.38,
@@ -14933,10 +14933,10 @@
    "share_idx_optp": 28.17,
    "share_optp": 28.85,
    "share_fo": 29.0,
-   "rfq_turnover": 13530.99,
-   "rfq_trades": 15077,
+   "rfq_turnover": 57.88,
+   "rfq_trades": 8019,
    "obpp_turnover": null,
-   "egr_turnover": 0.6892,
+   "egr_turnover": 0.0027,
    "_errors": {
     "mcx": "MCX 2026-12-02: HTTP 403"
    }
@@ -14963,10 +14963,10 @@
     "electricity": 0.38,
     "natgas": 120.18
    },
-   "rfq_turnover": 13530.99,
-   "rfq_trades": 15077,
+   "rfq_turnover": 57.88,
+   "rfq_trades": 8019,
    "obpp_turnover": null,
-   "egr_turnover": 0.6892,
+   "egr_turnover": 0.0027,
    "nse_fo": 10437690.75,
    "bse_fo": 87065428.19,
    "share_cm": 91.57,
@@ -14996,14 +14996,10 @@
    "bse_stk_optp": 0.15072575,
    "bse_idx_optp": 3344519.61585355,
    "bse_optp": 3344519.7665792997,
-   "rfq_turnover": 13530.99,
-   "rfq_trades": 15077,
+   "rfq_turnover": 57.88,
+   "rfq_trades": 8019,
    "obpp_turnover": null,
-   "egr_turnover": 0.6892,
-   "_errors": {
-    "nse_com": "NSE COM 2026-12-04: File is not a zip file",
-    "mcx": "MCX 2026-12-04: HTTP 403"
-   },
+   "egr_turnover": 0.0027,
    "nse_fo": 23236079.99,
    "bse_fo": 3344778.9,
    "share_cm": 93.01,
@@ -15013,7 +15009,57 @@
    "share_stk_optp": 100.0,
    "share_idx_optp": 87.19,
    "share_optp": 87.37,
-   "share_fo": 87.42
+   "share_fo": 87.42,
+   "nse_com": 34839.8441796,
+   "cx_nse": {
+    "gold10g": 4.06,
+    "crude": 34714.56,
+    "electricity": 0.48,
+    "natgas": 120.74
+   },
+   "_errors": {
+    "mcx": "MCX 2026-12-04: HTTP 403"
+   }
+  },
+  "2026-12-07": {
+   "nse_cm": 105910.4,
+   "nse_stk_fut": 52241.363449075,
+   "nse_idx_fut": 9156.44375125,
+   "nse_fut": 61397.807200325,
+   "nse_stk_optp": 396601.99255395005,
+   "nse_idx_optp": 27073220.801368374,
+   "nse_optp": 27469822.793922324,
+   "bse_cm": 9428.0846653,
+   "bse_stk_fut": 0.0,
+   "bse_idx_fut": 116.247392675,
+   "bse_fut": 116.247392675,
+   "bse_stk_optp": 0.57000025,
+   "bse_idx_optp": 3384172.833342025,
+   "bse_optp": 3384173.403342275,
+   "nse_com": 110911.37716515,
+   "cx_nse": {
+    "gold10g": 1.62,
+    "crude": 110752.58,
+    "electricity": 0.95,
+    "natgas": 156.23
+   },
+   "rfq_turnover": 57.88,
+   "rfq_trades": 8019,
+   "obpp_turnover": null,
+   "egr_turnover": 0.0027,
+   "_errors": {
+    "mcx": "MCX 2026-12-07: HTTP 403"
+   },
+   "nse_fo": 27531220.6,
+   "bse_fo": 3384289.65,
+   "share_cm": 91.83,
+   "share_stk_fut": 100.0,
+   "share_idx_fut": 98.75,
+   "share_fut": 99.81,
+   "share_stk_optp": 100.0,
+   "share_idx_optp": 88.89,
+   "share_optp": 89.03,
+   "share_fo": 89.05
   }
  }
 }
