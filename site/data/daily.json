@@ -14933,10 +14933,10 @@
    "share_idx_optp": 28.17,
    "share_optp": 28.85,
    "share_fo": 29.0,
-   "rfq_turnover": 18723.98,
-   "rfq_trades": 15580,
+   "rfq_turnover": 400.47,
+   "rfq_trades": 2946,
    "obpp_turnover": null,
-   "egr_turnover": 0.0,
+   "egr_turnover": 0.0224,
    "_errors": {
     "mcx": "MCX 2026-12-02: HTTP 403"
    }
@@ -14963,10 +14963,10 @@
     "electricity": 0.38,
     "natgas": 120.18
    },
-   "rfq_turnover": 18723.98,
-   "rfq_trades": 15580,
+   "rfq_turnover": 400.47,
+   "rfq_trades": 2946,
    "obpp_turnover": null,
-   "egr_turnover": 0.0,
+   "egr_turnover": 0.0224,
    "nse_fo": 10437690.75,
    "bse_fo": 87065428.19,
    "share_cm": 91.57,
@@ -14996,10 +14996,10 @@
    "bse_stk_optp": 0.15072575,
    "bse_idx_optp": 3344519.61585355,
    "bse_optp": 3344519.7665792997,
-   "rfq_turnover": 18723.98,
-   "rfq_trades": 15580,
+   "rfq_turnover": 400.47,
+   "rfq_trades": 2946,
    "obpp_turnover": null,
-   "egr_turnover": 0.0,
+   "egr_turnover": 0.0224,
    "nse_fo": 23236079.99,
    "bse_fo": 3344778.9,
    "share_cm": 93.01,
@@ -15043,10 +15043,10 @@
     "electricity": 0.95,
     "natgas": 156.23
    },
-   "rfq_turnover": 18723.98,
-   "rfq_trades": 15580,
+   "rfq_turnover": 400.47,
+   "rfq_trades": 2946,
    "obpp_turnover": null,
-   "egr_turnover": 0.0,
+   "egr_turnover": 0.0224,
    "nse_fo": 27531220.6,
    "bse_fo": 3384289.65,
    "share_cm": 91.83,
@@ -15083,13 +15083,10 @@
     "electricity": 1.36,
     "natgas": 217.46
    },
-   "rfq_turnover": 18723.98,
-   "rfq_trades": 15580,
+   "rfq_turnover": 400.47,
+   "rfq_trades": 2946,
    "obpp_turnover": null,
-   "egr_turnover": 0.0,
-   "_errors": {
-    "mcx": "MCX 2026-12-08: HTTP 403"
-   },
+   "egr_turnover": 0.0224,
    "nse_fo": 80672807.56,
    "bse_fo": 4906404.14,
    "share_cm": 89.93,
@@ -15099,7 +15096,10 @@
    "share_stk_optp": 100.0,
    "share_idx_optp": 94.23,
    "share_optp": 94.26,
-   "share_fo": 94.27
+   "share_fo": 94.27,
+   "_errors": {
+    "mcx": "MCX 2026-12-08: HTTP 403"
+   }
   }
  }
 }
