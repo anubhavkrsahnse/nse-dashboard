@@ -14963,10 +14963,10 @@
     "electricity": 0.38,
     "natgas": 120.18
    },
-   "rfq_turnover": 5281.46,
-   "rfq_trades": 9851,
+   "rfq_turnover": 8615.45,
+   "rfq_trades": 11445,
    "obpp_turnover": null,
-   "egr_turnover": 0.0138,
+   "egr_turnover": 0.0153,
    "nse_fo": 10437690.75,
    "bse_fo": 87065428.19,
    "share_cm": 91.57,
@@ -14996,10 +14996,10 @@
    "bse_stk_optp": 0.15072575,
    "bse_idx_optp": 3344519.61585355,
    "bse_optp": 3344519.7665792997,
-   "rfq_turnover": 5281.46,
-   "rfq_trades": 9851,
+   "rfq_turnover": 8615.45,
+   "rfq_trades": 11445,
    "obpp_turnover": null,
-   "egr_turnover": 0.0138,
+   "egr_turnover": 0.0153,
    "nse_fo": 23236079.99,
    "bse_fo": 3344778.9,
    "share_cm": 93.01,
@@ -15043,10 +15043,10 @@
     "electricity": 0.95,
     "natgas": 156.23
    },
-   "rfq_turnover": 5281.46,
-   "rfq_trades": 9851,
+   "rfq_turnover": 8615.45,
+   "rfq_trades": 11445,
    "obpp_turnover": null,
-   "egr_turnover": 0.0138,
+   "egr_turnover": 0.0153,
    "nse_fo": 27531220.6,
    "bse_fo": 3384289.65,
    "share_cm": 91.83,
@@ -15083,10 +15083,10 @@
     "electricity": 1.36,
     "natgas": 217.46
    },
-   "rfq_turnover": 5281.46,
-   "rfq_trades": 9851,
+   "rfq_turnover": 8615.45,
+   "rfq_trades": 11445,
    "obpp_turnover": null,
-   "egr_turnover": 0.0138,
+   "egr_turnover": 0.0153,
    "nse_fo": 80672807.56,
    "bse_fo": 4906404.14,
    "share_cm": 89.93,
@@ -15123,13 +15123,10 @@
     "electricity": 1.34,
     "natgas": 205.84
    },
-   "rfq_turnover": 5281.46,
-   "rfq_trades": 9851,
+   "rfq_turnover": 8615.45,
+   "rfq_trades": 11445,
    "obpp_turnover": null,
-   "egr_turnover": 0.0138,
-   "_errors": {
-    "mcx": "MCX 2026-12-09: HTTP 403"
-   },
+   "egr_turnover": 0.0153,
    "nse_fo": 9486235.08,
    "bse_fo": 22759914.17,
    "share_cm": 92.82,
@@ -15139,7 +15136,10 @@
    "share_stk_optp": 100.0,
    "share_idx_optp": 28.24,
    "share_optp": 29.26,
-   "share_fo": 29.42
+   "share_fo": 29.42,
+   "_errors": {
+    "mcx": "MCX 2026-12-09: HTTP 403"
+   }
   }
  }
 }
