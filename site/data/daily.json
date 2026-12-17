@@ -15163,8 +15163,8 @@
     "electricity": 0.82,
     "natgas": 906.43
    },
-   "rfq_turnover": 11752.52,
-   "rfq_trades": 12117,
+   "rfq_turnover": 7386.02,
+   "rfq_trades": 16033,
    "obpp_turnover": null,
    "egr_turnover": 0.0,
    "nse_fo": 10048917.89,
@@ -15178,12 +15178,7 @@
    "share_optp": 10.71,
    "share_fo": 10.77,
    "_errors": {
-    "nse_cm": "https://archives.nseindia.com/archives/equities/mkt/MA101226.csv -> HTTP 403",
-    "nse_fo": "https://archives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261210_F_0000.csv.zip -> HTTP 403",
-    "nse_com": "NSE COM 2026-12-10: https://nsearchives.nseindia.com/content/com/BhavCopy_NSE_CO_0_0_0_20261210_F_0000.csv.zip -> HTTP 403",
-    "mcx": "MCX 2026-12-10: HTTP 403",
-    "nse_rfq": "NSE RFQ rfqtrades_listed: HTTP 403",
-    "nse_egr": "NSE EGR: HTTP 403"
+    "mcx": "MCX 2026-12-10: HTTP 403"
    }
   },
   "2026-12-11": {
@@ -15208,8 +15203,8 @@
     "electricity": 1.48,
     "natgas": 937.99
    },
-   "rfq_turnover": 11752.52,
-   "rfq_trades": 12117,
+   "rfq_turnover": 7386.02,
+   "rfq_trades": 16033,
    "obpp_turnover": null,
    "egr_turnover": 0.0,
    "nse_fo": 23263489.78,
@@ -15223,12 +15218,7 @@
    "share_optp": 88.44,
    "share_fo": 88.47,
    "_errors": {
-    "nse_cm": "https://archives.nseindia.com/archives/equities/mkt/MA111226.csv -> HTTP 403",
-    "nse_fo": "https://archives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261211_F_0000.csv.zip -> HTTP 403",
-    "nse_com": "NSE COM 2026-12-11: https://nsearchives.nseindia.com/content/com/BhavCopy_NSE_CO_0_0_0_20261211_F_0000.csv.zip -> HTTP 403",
-    "mcx": "MCX 2026-12-11: HTTP 403",
-    "nse_rfq": "NSE RFQ rfqtrades_listed: HTTP 403",
-    "nse_egr": "NSE EGR: HTTP 403"
+    "mcx": "MCX 2026-12-11: HTTP 403"
    }
   },
   "2026-12-14": {
@@ -15253,8 +15243,8 @@
     "electricity": 1.33,
     "natgas": 1316.01
    },
-   "rfq_turnover": 11752.52,
-   "rfq_trades": 12117,
+   "rfq_turnover": 7386.02,
+   "rfq_trades": 16033,
    "obpp_turnover": null,
    "egr_turnover": 0.0,
    "nse_fo": 28007458.52,
@@ -15268,12 +15258,7 @@
    "share_optp": 89.64,
    "share_fo": 89.66,
    "_errors": {
-    "nse_cm": "https://archives.nseindia.com/archives/equities/mkt/MA141226.csv -> HTTP 403",
-    "nse_fo": "https://archives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261214_F_0000.csv.zip -> HTTP 403",
-    "nse_com": "NSE COM 2026-12-14: https://nsearchives.nseindia.com/content/com/BhavCopy_NSE_CO_0_0_0_20261214_F_0000.csv.zip -> HTTP 403",
-    "mcx": "MCX 2026-12-14: HTTP 403",
-    "nse_rfq": "NSE RFQ rfqtrades_listed: HTTP 403",
-    "nse_egr": "NSE EGR: HTTP 403"
+    "mcx": "MCX 2026-12-14: HTTP 403"
    }
   },
   "2026-12-15": {
@@ -15298,8 +15283,8 @@
     "electricity": 0.9,
     "natgas": 1082.88
    },
-   "rfq_turnover": 11752.52,
-   "rfq_trades": 12117,
+   "rfq_turnover": 7386.02,
+   "rfq_trades": 16033,
    "obpp_turnover": null,
    "egr_turnover": 0.0,
    "nse_fo": 76251395.16,
@@ -15313,15 +15298,17 @@
    "share_optp": 94.21,
    "share_fo": 94.22,
    "_errors": {
-    "nse_cm": "https://archives.nseindia.com/archives/equities/mkt/MA151226.csv -> HTTP 403",
-    "nse_fo": "https://archives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261215_F_0000.csv.zip -> HTTP 403",
-    "nse_com": "NSE COM 2026-12-15: https://nsearchives.nseindia.com/content/com/BhavCopy_NSE_CO_0_0_0_20261215_F_0000.csv.zip -> HTTP 403",
-    "mcx": "MCX 2026-12-15: HTTP 403",
-    "nse_rfq": "NSE RFQ rfqtrades_listed: HTTP 403",
-    "nse_egr": "NSE EGR: HTTP 403"
+    "mcx": "MCX 2026-12-15: HTTP 403"
    }
   },
   "2026-12-16": {
+   "nse_cm": 107600.9,
+   "nse_stk_fut": 61257.80595988,
+   "nse_idx_fut": 12336.5631166,
+   "nse_fut": 73594.36907648,
+   "nse_stk_optp": 546732.2822045349,
+   "nse_idx_optp": 9574903.156278275,
+   "nse_optp": 10121635.43848281,
    "bse_cm": 11233.5085051,
    "bse_stk_fut": 0.20408,
    "bse_idx_fut": 228.821274,
@@ -15329,15 +15316,30 @@
    "bse_stk_optp": 0.750526625,
    "bse_idx_optp": 22111356.1178683,
    "bse_optp": 22111356.868394926,
-   "_errors": {
-    "nse_cm": "https://archives.nseindia.com/archives/equities/mkt/MA161226.csv -> HTTP 403",
-    "nse_fo": "https://archives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261216_F_0000.csv.zip -> HTTP 403",
-    "nse_com": "NSE COM 2026-12-16: https://nsearchives.nseindia.com/content/com/BhavCopy_NSE_CO_0_0_0_20261216_F_0000.csv.zip -> HTTP 403",
-    "mcx": "MCX 2026-12-16: HTTP 403",
-    "nse_rfq": "NSE RFQ rfqtrades_listed: HTTP 403",
-    "nse_egr": "NSE EGR: HTTP 403"
+   "nse_com": 2421.4742139,
+   "cx_nse": {
+    "gold10g": 0.77,
+    "crude": 1566.63,
+    "electricity": 1.13,
+    "natgas": 852.94
    },
-   "bse_fo": 22111585.89
+   "rfq_turnover": 7386.02,
+   "rfq_trades": 16033,
+   "obpp_turnover": null,
+   "egr_turnover": 0.0,
+   "_errors": {
+    "mcx": "MCX 2026-12-16: HTTP 403"
+   },
+   "nse_fo": 10195229.81,
+   "bse_fo": 22111585.89,
+   "share_cm": 90.55,
+   "share_stk_fut": 100.0,
+   "share_idx_fut": 98.18,
+   "share_fut": 99.69,
+   "share_stk_optp": 100.0,
+   "share_idx_optp": 30.22,
+   "share_optp": 31.4,
+   "share_fo": 31.56
   }
  }
 }
