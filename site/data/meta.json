@@ -1,21 +1,46 @@
 {
- "updated_utc": "2026-12-16T23:10:35Z",
- "last_trading_day": "2026-12-15",
+ "updated_utc": "2026-12-17T00:44:49Z",
+ "last_trading_day": "2026-12-16",
  "recent_fetch_errors": {
-  "2026-12-09": {
-   "mcx": "MCX 2026-12-09: HTTP 403"
-  },
   "2026-12-10": {
-   "mcx": "MCX 2026-12-10: HTTP 403"
+   "nse_cm": "https://archives.nseindia.com/archives/equities/mkt/MA101226.csv -> HTTP 403",
+   "nse_fo": "https://archives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261210_F_0000.csv.zip -> HTTP 403",
+   "nse_com": "NSE COM 2026-12-10: https://nsearchives.nseindia.com/content/com/BhavCopy_NSE_CO_0_0_0_20261210_F_0000.csv.zip -> HTTP 403",
+   "mcx": "MCX 2026-12-10: HTTP 403",
+   "nse_rfq": "NSE RFQ rfqtrades_listed: HTTP 403",
+   "nse_egr": "NSE EGR: HTTP 403"
   },
   "2026-12-11": {
-   "mcx": "MCX 2026-12-11: HTTP 403"
+   "nse_cm": "https://archives.nseindia.com/archives/equities/mkt/MA111226.csv -> HTTP 403",
+   "nse_fo": "https://archives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261211_F_0000.csv.zip -> HTTP 403",
+   "nse_com": "NSE COM 2026-12-11: https://nsearchives.nseindia.com/content/com/BhavCopy_NSE_CO_0_0_0_20261211_F_0000.csv.zip -> HTTP 403",
+   "mcx": "MCX 2026-12-11: HTTP 403",
+   "nse_rfq": "NSE RFQ rfqtrades_listed: HTTP 403",
+   "nse_egr": "NSE EGR: HTTP 403"
   },
   "2026-12-14": {
-   "mcx": "MCX 2026-12-14: HTTP 403"
+   "nse_cm": "https://archives.nseindia.com/archives/equities/mkt/MA141226.csv -> HTTP 403",
+   "nse_fo": "https://archives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261214_F_0000.csv.zip -> HTTP 403",
+   "nse_com": "NSE COM 2026-12-14: https://nsearchives.nseindia.com/content/com/BhavCopy_NSE_CO_0_0_0_20261214_F_0000.csv.zip -> HTTP 403",
+   "mcx": "MCX 2026-12-14: HTTP 403",
+   "nse_rfq": "NSE RFQ rfqtrades_listed: HTTP 403",
+   "nse_egr": "NSE EGR: HTTP 403"
   },
   "2026-12-15": {
-   "mcx": "MCX 2026-12-15: HTTP 403"
+   "nse_cm": "https://archives.nseindia.com/archives/equities/mkt/MA151226.csv -> HTTP 403",
+   "nse_fo": "https://archives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261215_F_0000.csv.zip -> HTTP 403",
+   "nse_com": "NSE COM 2026-12-15: https://nsearchives.nseindia.com/content/com/BhavCopy_NSE_CO_0_0_0_20261215_F_0000.csv.zip -> HTTP 403",
+   "mcx": "MCX 2026-12-15: HTTP 403",
+   "nse_rfq": "NSE RFQ rfqtrades_listed: HTTP 403",
+   "nse_egr": "NSE EGR: HTTP 403"
+  },
+  "2026-12-16": {
+   "nse_cm": "https://archives.nseindia.com/archives/equities/mkt/MA161226.csv -> HTTP 403",
+   "nse_fo": "https://archives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261216_F_0000.csv.zip -> HTTP 403",
+   "nse_com": "NSE COM 2026-12-16: https://nsearchives.nseindia.com/content/com/BhavCopy_NSE_CO_0_0_0_20261216_F_0000.csv.zip -> HTTP 403",
+   "mcx": "MCX 2026-12-16: HTTP 403",
+   "nse_rfq": "NSE RFQ rfqtrades_listed: HTTP 403",
+   "nse_egr": "NSE EGR: HTTP 403"
   }
  },
  "segments": {

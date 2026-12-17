@@ -767,7 +767,7 @@
   "share_fo": 55.45
  },
  "2026-12": {
-  "days": 11,
+  "days": 12,
   "nse_cm": 1300168.67,
   "nse_stk_fut": 640133.38,
   "nse_idx_fut": 154354.88,
@@ -775,13 +775,13 @@
   "nse_stk_optp": 4468995.96,
   "nse_idx_optp": 370138448.43,
   "nse_optp": 374607444.39,
-  "bse_cm": 121427.48,
-  "bse_stk_fut": 2.8,
-  "bse_idx_fut": 2290.6,
-  "bse_fut": 2293.39,
-  "bse_stk_optp": 4.18,
-  "bse_idx_optp": 244465787.29,
-  "bse_optp": 244465791.47,
+  "bse_cm": 132660.99,
+  "bse_stk_fut": 3.0,
+  "bse_idx_fut": 2519.42,
+  "bse_fut": 2522.42,
+  "bse_stk_optp": 4.93,
+  "bse_idx_optp": 266577143.41,
+  "bse_optp": 266577148.34,
   "nse_com": 1575311.55,
   "cx_nse": {
    "gold10g": 16.76,
@@ -793,14 +793,14 @@
   "rfq_trades": 127947.0,
   "egr_turnover": 2.93,
   "nse_fo": 375401932.66,
-  "bse_fo": 244468084.87,
-  "share_cm": 91.46,
+  "bse_fo": 266579670.76,
+  "share_cm": 90.74,
   "share_stk_fut": 100.0,
-  "share_idx_fut": 98.54,
-  "share_fut": 99.71,
+  "share_idx_fut": 98.39,
+  "share_fut": 99.68,
   "share_stk_optp": 100.0,
-  "share_idx_optp": 60.22,
-  "share_optp": 60.51,
-  "share_fo": 60.56
+  "share_idx_optp": 58.13,
+  "share_optp": 58.42,
+  "share_fo": 58.48
  }
 }
