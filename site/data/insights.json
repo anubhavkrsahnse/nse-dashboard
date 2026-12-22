@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-21T23:11:16Z",
+ "generated_utc": "2026-12-22T01:11:37Z",
  "insights": [
   {
    "segment": "stk_fut",
    "label": "Stock Futures",
    "rival": "BSE",
    "severity": "high",
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "headline": "NSE Stock Futures share 100.00% (+0.00pp DoD, +0.00pp WoW, +0.00pp MoM) vs BSE",
    "impact": "NSE stock futures share is at its highest in the tracked window - momentum is with NSE.",
    "reason": "Possible driver in the news below - verify before acting.",
@@ -31,7 +31,7 @@
    "label": "Stock Options",
    "rival": "BSE",
    "severity": "high",
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "headline": "NSE Stock Options share 100.00% (+0.00pp DoD, +0.00pp WoW, +0.00pp MoM) vs BSE",
    "impact": "NSE stock options share is at its highest in the tracked window - momentum is with NSE.",
    "reason": "Possible driver in the news below - verify before acting.",
@@ -44,35 +44,10 @@
      "date": "Fri, 18 Dec 2026 04:35:41 GMT"
     },
     {
-     "title": "Mehta Hitech Industries shares list at 12.5% premium on NSE, BSE; here's how much investors made per lot - Upstox",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNanNYT0FSY2FKWml6UndSUEotdUJmOHpkVGtlcjhuc2tvdzE2bWZOOExKaDl6ZEhvUlFvWDVYcjVnWEVXLWVNVFZHOU9NaVJjS2lFS2xBU3BiQndOd0Q3V01wSXFCNmhpa2gzRDNtVWN6RERRMkwtQ2RzTjY5dlRHblRkZ2I3cVpNNEQ5N0t4YjAzdE5IZmhqOVloYXVNTVNnaVhfYzVteG1zZTZFeHB5VHhBejJkMkZLbjdiZ3RleDJTc3JQams5QW5yWUlWTDNXVG4zU1MtSWtvelJDSFlvQ2g2dU5RbmZuTFhITTZ3?oc=5",
+     "title": "Milestone Gears shares debut at over 2% premium on NSE, BSE; here's how much investors made per lot - Upstox",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcnc1X2xZMEN1R0t4TXFYaXE5aXBQSXRQRmFpczRRaVh2T2hZSWkwaE5KVnhIZ1NIMEIyNnJrXzlVNHBpbDgzTjZIeVJoa2hzU0dvblJTcVdyLWpBSVVROVUyOXZLTTRwQ1dJLTZuUTBkLU16ZlNNcEpBTXBTRE1feTBtVkUtX3dGZFlSTkxhUmxEb2J4bFl2Ukk4dzJPRjJQUnVoMVFxX3VCWmZ1YWVsNHN2UDUwTUVDUDY1UUU1bUcxTXlSSFNKTk11QlE3b2xBeERWZEtDTk9xMWJUWlB1SFdpcHRGMGc?oc=5",
      "source": "Google News",
-     "date": "Tue, 15 Dec 2026 04:21:05 GMT"
-    }
-   ]
-  },
-  {
-   "segment": "idx_optp",
-   "label": "Index Options",
-   "rival": "BSE",
-   "severity": "high",
-   "date": "2026-12-18",
-   "headline": "NSE Index Options share 87.15% (+76.89pp DoD, -1.07pp WoW, -1.36pp MoM) vs BSE",
-   "impact": "BSE has gained ~1.1pp of index options share over the past week - a sustained trend, not noise.",
-   "reason": "Likely driven by expiry-day mix and the relative pull of BSE weekly index options - confirm against the linked headlines and the expiry calendar.",
-   "actionable": "Index-options premium is the key battleground - BSE's Sensex/Bankex weeklies are pulling premium share. Review expiry-day calendar and contract specs urgently.",
-   "news": [
-    {
-     "title": "BSE Share Price Rallies After Exchange Cuts Cash Market Charges by 20% and Raises Index Options Fees; NSE Share Price Also in Focus - Kotak Neo",
-     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQVWdOYWl6Z1BVME1NWTZfRU1fbDFZQnZBdEJRRTl2N1dzYlQ2QXk5YzNlWGtjOGdidzVQVTFfaHVXZXBfOGRCc1E3SWFMRi04WC16R2J1MUo2SHR3WGFNRk1NVWVYazR4SzduWF9aSjgwU3ctdXFIMHJLRTRfd1RRcXNxQ2hmUWwzZC1vMXozMjF5ekRmWExvaUJXeGwzQkNtZUtob3NjMEN5b0EwNi1xZlVhNU9QREgzODB6dlNYMkZnZmhJVTA2QXRkT2JXYlF6aUxUWWp4UEF6YUJuajFENXFCYzdCVE9fU0Q5REw3aFkxX2VPaDhGNGIyLTNMM0E0Mk9IUWtB?oc=5",
-     "source": "Google News",
-     "date": "Fri, 18 Dec 2026 05:32:56 GMT"
-    },
-    {
-     "title": "SENSEX Expiry: Why Options Can Lose 99% [TWC] for BSE:SENSEX by ARGunaSundar - TradingView",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZmdnNHRFZnUtUEs0Ymlrb0VQYnBHalpTRjdtb2gyVERBdGQ2VnlVMUhMWjZxcFVsTzl3SHBCdnNxQjRLTEVyb21KV1dURnFteFhCZU13S3JGVElkUDVkLUpTR25NazFOZ29lclpfRlFCRFhuUzEtamwxSEN4czhBUnV2cXUxVGdXRFkxTVFQS19iWDlQMVVz?oc=5",
-     "source": "Google News F&O",
-     "date": "Thu, 17 Dec 2026 00:37:00 GMT"
+     "date": "Tue, 15 Dec 2026 04:25:04 GMT"
     }
    ]
   },
@@ -81,11 +56,11 @@
    "label": "Cash Market",
    "rival": "BSE",
    "severity": "normal",
-   "date": "2026-12-18",
-   "headline": "NSE Cash Market share 92.20% (+1.68pp DoD, +1.14pp WoW, -0.54pp MoM) vs BSE",
-   "impact": "NSE added ~1.1pp of cash market share this week - competitive position strengthening.",
+   "date": "2026-12-21",
+   "headline": "NSE Cash Market share 90.77% (-1.43pp DoD, -0.20pp WoW, -0.58pp MoM) vs BSE",
+   "impact": "NSE cash market share is broadly stable (±1.43pp on the day).",
    "reason": "Possible driver in the news below - verify before acting.",
-   "actionable": "Cash lead intact: lock in flow with co-location and retail onboarding pushes before BSE responds.",
+   "actionable": "Defend cash liquidity: review transaction-charge slabs and market-maker incentives on mid/small-caps where BSE is gaining.",
    "news": [
     {
      "title": "BSE Share Price Rallies After Exchange Cuts Cash Market Charges by 20% and Raises Index Options Fees; NSE Share Price Also in Focus - Kotak Neo",
@@ -106,11 +81,11 @@
    "label": "Index Futures",
    "rival": "BSE",
    "severity": "normal",
-   "date": "2026-12-18",
-   "headline": "NSE Index Futures share 98.78% (+0.78pp DoD, +0.04pp WoW, +0.05pp MoM) vs BSE",
-   "impact": "NSE index futures share is broadly stable (±0.78pp on the day).",
+   "date": "2026-12-21",
+   "headline": "NSE Index Futures share 98.64% (-0.14pp DoD, +0.15pp WoW, +0.05pp MoM) vs BSE",
+   "impact": "NSE index futures share is broadly stable (±0.14pp on the day).",
    "reason": "Possible driver in the news below - verify before acting.",
-   "actionable": "Index-futures lead holding: bundle with options to keep the hedging flow on NSE.",
+   "actionable": "Index-futures share slipping: benchmark Nifty vs Sensex futures costs and expiry-day mechanics against BSE.",
    "news": [
     {
      "title": "Stock Market Holiday Next Week – NSE, BSE to Remain Closed on December 25 for Christmas; Check MCX and US Market Schedule - Kotak Neo",
@@ -131,9 +106,9 @@
    "label": "Total Futures",
    "rival": "BSE",
    "severity": "normal",
-   "date": "2026-12-18",
-   "headline": "NSE Total Futures share 99.84% (+0.15pp DoD, +0.11pp WoW, -0.03pp MoM) vs BSE",
-   "impact": "NSE total futures share is broadly stable (±0.15pp on the day).",
+   "date": "2026-12-21",
+   "headline": "NSE Total Futures share 99.84% (+0.00pp DoD, +0.06pp WoW, -0.02pp MoM) vs BSE",
+   "impact": "NSE total futures share is broadly stable (±0.00pp on the day).",
    "reason": "Possible driver in the news below - verify before acting.",
    "actionable": "Futures franchise strong; maintain.",
    "news": [
@@ -152,13 +127,38 @@
    ]
   },
   {
+   "segment": "idx_optp",
+   "label": "Index Options",
+   "rival": "BSE",
+   "severity": "normal",
+   "date": "2026-12-21",
+   "headline": "NSE Index Options share 89.03% (+1.88pp DoD, -0.46pp WoW, -0.07pp MoM) vs BSE",
+   "impact": "NSE index options share is broadly stable (±1.88pp on the day).",
+   "reason": "Likely driven by expiry-day mix and the relative pull of BSE weekly index options - confirm against the linked headlines and the expiry calendar.",
+   "actionable": "Index-options premium is the key battleground - BSE's Sensex/Bankex weeklies are pulling premium share. Review expiry-day calendar and contract specs urgently.",
+   "news": [
+    {
+     "title": "BSE Share Price Rallies After Exchange Cuts Cash Market Charges by 20% and Raises Index Options Fees; NSE Share Price Also in Focus - Kotak Neo",
+     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQVWdOYWl6Z1BVME1NWTZfRU1fbDFZQnZBdEJRRTl2N1dzYlQ2QXk5YzNlWGtjOGdidzVQVTFfaHVXZXBfOGRCc1E3SWFMRi04WC16R2J1MUo2SHR3WGFNRk1NVWVYazR4SzduWF9aSjgwU3ctdXFIMHJLRTRfd1RRcXNxQ2hmUWwzZC1vMXozMjF5ekRmWExvaUJXeGwzQkNtZUtob3NjMEN5b0EwNi1xZlVhNU9QREgzODB6dlNYMkZnZmhJVTA2QXRkT2JXYlF6aUxUWWp4UEF6YUJuajFENXFCYzdCVE9fU0Q5REw3aFkxX2VPaDhGNGIyLTNMM0E0Mk9IUWtB?oc=5",
+     "source": "Google News",
+     "date": "Fri, 18 Dec 2026 05:32:56 GMT"
+    },
+    {
+     "title": "SENSEX Expiry: Why Options Can Lose 99% [TWC] for BSE:SENSEX by ARGunaSundar - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZmdnNHRFZnUtUEs0Ymlrb0VQYnBHalpTRjdtb2gyVERBdGQ2VnlVMUhMWjZxcFVsTzl3SHBCdnNxQjRLTEVyb21KV1dURnFteFhCZU13S3JGVElkUDVkLUpTR25NazFOZ29lclpfRlFCRFhuUzEtamwxSEN4czhBUnV2cXUxVGdXRFkxTVFQS19iWDlQMVVz?oc=5",
+     "source": "Google News F&O",
+     "date": "Thu, 17 Dec 2026 00:37:00 GMT"
+    }
+   ]
+  },
+  {
    "segment": "optp",
    "label": "Total Options",
    "rival": "BSE",
    "severity": "normal",
-   "date": "2026-12-18",
-   "headline": "NSE Total Options share 87.54% (+76.75pp DoD, -0.90pp WoW, -1.54pp MoM) vs BSE",
-   "impact": "NSE total options share is broadly stable (±76.75pp on the day).",
+   "date": "2026-12-21",
+   "headline": "NSE Total Options share 89.28% (+1.74pp DoD, -0.36pp WoW, -0.24pp MoM) vs BSE",
+   "impact": "NSE total options share is broadly stable (±1.74pp on the day).",
    "reason": "Likely driven by expiry-day mix and the relative pull of BSE weekly index options - confirm against the linked headlines and the expiry calendar.",
    "actionable": "Total options premium share is the headline metric BSE is chasing - treat any sustained decline as strategic.",
    "news": [
@@ -181,9 +181,9 @@
    "label": "Total F&O",
    "rival": "BSE",
    "severity": "normal",
-   "date": "2026-12-18",
-   "headline": "NSE Total F&O share 87.59% (+76.73pp DoD, -0.88pp WoW, -1.60pp MoM) vs BSE",
-   "impact": "NSE total f&o share is broadly stable (±76.73pp on the day).",
+   "date": "2026-12-21",
+   "headline": "NSE Total F&O share 89.31% (+1.72pp DoD, -0.35pp WoW, -0.29pp MoM) vs BSE",
+   "impact": "NSE total f&o share is broadly stable (±1.72pp on the day).",
    "reason": "Likely driven by expiry-day mix and the relative pull of BSE weekly index options - confirm against the linked headlines and the expiry calendar.",
    "actionable": "Overall F&O share eroding - board-level competitive review warranted.",
    "news": [
@@ -247,10 +247,10 @@
    "date": "Fri, 18 Dec 2026 04:35:41 GMT"
   },
   {
-   "title": "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxONUFuODlTd0N2a1JFS3VQdWVLOXhNUUFxRVZmTVR5N2lhRlctYzFaYWx2T01RWnBmSEhKV3h4Tl8tSWZqWjYtTUFUdmpuanBtLXN0emZGNVdxSkxONmV5eHRLdzBSNU9BcjJhX0RWWVAxU2MxYlVBVEFkUkRwYThFYjdqSmdUd2RlaFpFLWFRdEo4REtEZl9oZmhHMHpPZ2ZTTUVjckRmNGVvMEdTMDVMYVZpR251UERDRlV1aDZKQndqb0FraU9hNVRpdXNxeGppdlNyM09tQmhZeUVMOXBvMGFpeC1ieDl2bUJ3QWhGVHMwa0hacnNwOHFIMC1jcU9wZEV5M2ZXU2VCeTc3TW1rRdIBlgJBVV95cUxQX05MOHp0cVJMQnE3QkIxMmJHYll2cHBTcWM1cl9OdVdLYWtvNzdmZkRZU0FUZ2V4eFBBODdXUjJNLVJPUDY1VldiVy1LandKN2l3SlNZcGRud2Y1MGVJVmhaS1REUU5DNF9SMDhoelg4NVB1RHc4Y09kN2otVElLRENGeUJkd3lQZ1hmdmRJQ3FUSmg1WnU0S1A5czZYVEotenZGd0NFVXJpNHh5Zk5KUTFYS3FGSEtuaEZCY0hQZ3FWa0wxY2ZoenllMkpuM2FQUzl2TFZEWmJQS295bEZEOEhwWXE2TzZsUkJ1bzRxc3dzZmFjeWlqQnBpMF9zZDY4MDRxUWJ6OFh1V1NTRWFxSDRZWmt4QQ?oc=5",
+   "title": "Market News: Share Market Today, NIFTY, BSE/NSE LIVE, Sensex Today, Latest Share Market News Live Updates - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA2eURra0RNN0hZR0ZxYmMxV00ycGZkVS14M1JaTGFnc2lGeVdLS3NUaDQ0Q0pKSkpLbDcwMUhQN1lwcHJNbmc?oc=5",
    "source": "Google News",
-   "date": "Fri, 18 Dec 2026 08:52:28 GMT"
+   "date": "Fri, 18 Dec 2026 08:00:00 GMT"
   },
   {
    "title": "BSE vs NSE vs MCX: Which exchange offers the best growth and risk-reward opportunity in 2027? - The Economic Times",
@@ -268,7 +268,7 @@
    "title": "BSE Share Price - Live NSE: BSE Stock Price & Chart - Upstox",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pTnN6TVlhQ29TZ05VSFcxRWpEeUY5TWpBNUhXTm1OYldOWGZqOUNlOWdpSDhJMFdISmdPQjcyV1FIalhzdHRYSzhMZGpVZDlGb3RjSVJPRDg3Tnhadm5r?oc=5",
    "source": "Google News",
-   "date": "Fri, 18 Dec 2026 08:00:00 GMT"
+   "date": "Mon, 21 Dec 2026 01:32:13 GMT"
   },
   {
    "title": "NSE Share Price Today - National Stock Exchange of India on NSE/BSE - scanx.trade",
@@ -277,16 +277,16 @@
    "date": "Sat, 19 Dec 2026 12:27:42 GMT"
   },
   {
-   "title": "BSE shares log 9% gains after sharp hike in charges on options contracts - The New Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb2k3a3FBRUdsV2NhRDdGWXF5LWN1X21KUWdUTWZ1RUNzLVBwMUtRVWRGXzNiTXpiZm5KcVBmdVJKSjctU09fa1FzbUlIU0ExRWIwVkhkb0RJVklQT0h1WUQ3bHZOTGViY1FrQ2RSU0tuSmRMY2FpSFZDSEd4N2Q1UnB1ODJnWUlTTGVOTUFFWGFLUVRpWGRVb0lLWHgyMEUtUGVVdkhiUXdnbjM5VzVhQ1g3V0IwUXR0cE9CczFQMF9HblnSAdABQVVfeXFMT0JNOXBnR0sybVhvVFByOFVSaDVpd0hVaWtjaXRRRENiZTdpLUpLQ1FzRDhvbmlmR2kyMGw2V3c1Mm9pWFZfUk1Wb3ZoVGE1Nk8xTlBMMmNHV0gyOXMwbV9xNVBsUE1IcGxvZmJwU25XdmpobEpRc3A0R0JzNWJtY3NzQ1gtMkNPQWhVRHJqUUtsY1FzSmlVUWNfeVZ3bkp1ZWtOMDNoNko0bFRUeXFkRmFKaDkwUVNxYUN3cHl3MFUtb2RzV0tfVnY2UTJPS0cxTA?oc=5",
-   "source": "Google News",
-   "date": "Sat, 19 Dec 2026 02:43:03 GMT"
-  },
-  {
    "title": "NSE Share Price Falls Over 2% as Lock-In Period for 1.9 Crore Shares Ends Today; BSE Shares Slip - Kotak Neo",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaDlkckkxOVVqSVBRY1QwV0puWmRxMWJIYmdNdVlyd3JOZG55Q3VwbFVMY2tMbGRZNmtIbk9tS2hQeVA4dlhJdUtpOHV2bHZQZ3d5ZEpobVdSN215S1BwZjEzQU1leDVwei1OX01OMWhEak0yZy1KcEt4SDhFdWVEUERZZUJVV0tyYkozX0NwWFR2UnFULUNsMkFYQTlvZVpFWVJrOGlDTC14VjlWYl9Uel9hYWZSb3lSNGwzdzUzNzdVX1ZubzByZXFSaTVDaEFIRDNpdmd1VQ?oc=5",
    "source": "Google News",
    "date": "Mon, 21 Dec 2026 07:48:00 GMT"
+  },
+  {
+   "title": "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxONUFuODlTd0N2a1JFS3VQdWVLOXhNUUFxRVZmTVR5N2lhRlctYzFaYWx2T01RWnBmSEhKV3h4Tl8tSWZqWjYtTUFUdmpuanBtLXN0emZGNVdxSkxONmV5eHRLdzBSNU9BcjJhX0RWWVAxU2MxYlVBVEFkUkRwYThFYjdqSmdUd2RlaFpFLWFRdEo4REtEZl9oZmhHMHpPZ2ZTTUVjckRmNGVvMEdTMDVMYVZpR251UERDRlV1aDZKQndqb0FraU9hNVRpdXNxeGppdlNyM09tQmhZeUVMOXBvMGFpeC1ieDl2bUJ3QWhGVHMwa0hacnNwOHFIMC1jcU9wZEV5M2ZXU2VCeTc3TW1rRdIBlgJBVV95cUxQX05MOHp0cVJMQnE3QkIxMmJHYll2cHBTcWM1cl9OdVdLYWtvNzdmZkRZU0FUZ2V4eFBBODdXUjJNLVJPUDY1VldiVy1LandKN2l3SlNZcGRud2Y1MGVJVmhaS1REUU5DNF9SMDhoelg4NVB1RHc4Y09kN2otVElLRENGeUJkd3lQZ1hmdmRJQ3FUSmg1WnU0S1A5czZYVEotenZGd0NFVXJpNHh5Zk5KUTFYS3FGSEtuaEZCY0hQZ3FWa0wxY2ZoenllMkpuM2FQUzl2TFZEWmJQS295bEZEOEhwWXE2TzZsUkJ1bzRxc3dzZmFjeWlqQnBpMF9zZDY4MDRxUWJ6OFh1V1NTRWFxSDRZWmt4QQ?oc=5",
+   "source": "Google News",
+   "date": "Fri, 18 Dec 2026 08:52:28 GMT"
   },
   {
    "title": "Stock exchange beats stock market: How BSE's 56% rally left every Nifty heavyweight behind in 2026 - The Economic Times",
@@ -301,10 +301,10 @@
    "date": "Fri, 11 Dec 2026 08:00:00 GMT"
   },
   {
-   "title": "Mehta Hitech Industries shares list at 12.5% premium on NSE, BSE; here's how much investors made per lot - Upstox",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNanNYT0FSY2FKWml6UndSUEotdUJmOHpkVGtlcjhuc2tvdzE2bWZOOExKaDl6ZEhvUlFvWDVYcjVnWEVXLWVNVFZHOU9NaVJjS2lFS2xBU3BiQndOd0Q3V01wSXFCNmhpa2gzRDNtVWN6RERRMkwtQ2RzTjY5dlRHblRkZ2I3cVpNNEQ5N0t4YjAzdE5IZmhqOVloYXVNTVNnaVhfYzVteG1zZTZFeHB5VHhBejJkMkZLbjdiZ3RleDJTc3JQams5QW5yWUlWTDNXVG4zU1MtSWtvelJDSFlvQ2g2dU5RbmZuTFhITTZ3?oc=5",
+   "title": "Milestone Gears shares debut at over 2% premium on NSE, BSE; here's how much investors made per lot - Upstox",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcnc1X2xZMEN1R0t4TXFYaXE5aXBQSXRQRmFpczRRaVh2T2hZSWkwaE5KVnhIZ1NIMEIyNnJrXzlVNHBpbDgzTjZIeVJoa2hzU0dvblJTcVdyLWpBSVVROVUyOXZLTTRwQ1dJLTZuUTBkLU16ZlNNcEpBTXBTRE1feTBtVkUtX3dGZFlSTkxhUmxEb2J4bFl2Ukk4dzJPRjJQUnVoMVFxX3VCWmZ1YWVsNHN2UDUwTUVDUDY1UUU1bUcxTXlSSFNKTk11QlE3b2xBeERWZEtDTk9xMWJUWlB1SFdpcHRGMGc?oc=5",
    "source": "Google News",
-   "date": "Tue, 15 Dec 2026 04:21:05 GMT"
+   "date": "Tue, 15 Dec 2026 04:25:04 GMT"
   },
   {
    "title": "BSE Share Price Rallies After Exchange Cuts Cash Market Charges by 20% and Raises Index Options Fees; NSE Share Price Also in Focus - Kotak Neo",
@@ -319,10 +319,10 @@
    "date": "Thu, 17 Dec 2026 05:40:36 GMT"
   },
   {
-   "title": "Veritas Finance shares list at over 7% discount on NSE, BSE; here's how much investors lost per lot - Upstox",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPOUFhODRJUkRDRU96dXlzTVEtN1Z4dXo1Yl9xQXVtNFZHa0h3azREMk1GXzZlcUpzUmFKMTd4X0xCQW92akg2Z1dJU2ZKNy1TbGQxVlF6T1VzYV9QNnhreDBjNUhuQndnRGlFOGlHRC0wR2QtS1lpRkVTYklET1ZKVE1IQlhyLVlyTGprV1FpV293QXc0c25UQ3VRNVdDMmZoSDktaEJEVTg4bEJZREZrN09OVGhBSmpOM0lTb3Y2ZHVBbXVLc2xaR2w5aDFWa0Y3N3JlMVhxOXlkZmNpajhiSjJyNmJ3WGs?oc=5",
+   "title": "Mehta Hitech Industries shares list at 12.5% premium on NSE, BSE; here's how much investors made per lot - Upstox",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNanNYT0FSY2FKWml6UndSUEotdUJmOHpkVGtlcjhuc2tvdzE2bWZOOExKaDl6ZEhvUlFvWDVYcjVnWEVXLWVNVFZHOU9NaVJjS2lFS2xBU3BiQndOd0Q3V01wSXFCNmhpa2gzRDNtVWN6RERRMkwtQ2RzTjY5dlRHblRkZ2I3cVpNNEQ5N0t4YjAzdE5IZmhqOVloYXVNTVNnaVhfYzVteG1zZTZFeHB5VHhBejJkMkZLbjdiZ3RleDJTc3JQams5QW5yWUlWTDNXVG4zU1MtSWtvelJDSFlvQ2g2dU5RbmZuTFhITTZ3?oc=5",
    "source": "Google News",
-   "date": "Wed, 16 Dec 2026 04:26:26 GMT"
+   "date": "Tue, 15 Dec 2026 04:21:05 GMT"
   },
   {
    "title": "Kotak Institutional Equities downgrades NSE stock; maintains 'add' on BSE - Business Standard",
@@ -331,22 +331,16 @@
    "date": "Wed, 09 Dec 2026 08:00:00 GMT"
   },
   {
-   "title": "Milestone Gears shares debut at over 2% premium on NSE, BSE; here's how much investors made per lot - Upstox",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcnc1X2xZMEN1R0t4TXFYaXE5aXBQSXRQRmFpczRRaVh2T2hZSWkwaE5KVnhIZ1NIMEIyNnJrXzlVNHBpbDgzTjZIeVJoa2hzU0dvblJTcVdyLWpBSVVROVUyOXZLTTRwQ1dJLTZuUTBkLU16ZlNNcEpBTXBTRE1feTBtVkUtX3dGZFlSTkxhUmxEb2J4bFl2Ukk4dzJPRjJQUnVoMVFxX3VCWmZ1YWVsNHN2UDUwTUVDUDY1UUU1bUcxTXlSSFNKTk11QlE3b2xBeERWZEtDTk9xMWJUWlB1SFdpcHRGMGc?oc=5",
+   "title": "Veritas Finance shares list at over 7% discount on NSE, BSE; here's how much investors lost per lot - Upstox",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPOUFhODRJUkRDRU96dXlzTVEtN1Z4dXo1Yl9xQXVtNFZHa0h3azREMk1GXzZlcUpzUmFKMTd4X0xCQW92akg2Z1dJU2ZKNy1TbGQxVlF6T1VzYV9QNnhreDBjNUhuQndnRGlFOGlHRC0wR2QtS1lpRkVTYklET1ZKVE1IQlhyLVlyTGprV1FpV293QXc0c25UQ3VRNVdDMmZoSDktaEJEVTg4bEJZREZrN09OVGhBSmpOM0lTb3Y2ZHVBbXVLc2xaR2w5aDFWa0Y3N3JlMVhxOXlkZmNpajhiSjJyNmJ3WGs?oc=5",
    "source": "Google News",
-   "date": "Tue, 15 Dec 2026 04:25:04 GMT"
+   "date": "Wed, 16 Dec 2026 04:26:26 GMT"
   },
   {
-   "title": "NSE's market value crosses ₹6 trillion for first time on record rally - Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaGgyQnowdTlweTFaNFBLRjZJeUEyU0hjQnJrcVpPT0kyVnUyU0tmTzhURWVVWjJMSGxGY25uVU9LREhKLVgtbVlPaGFCN1pzdDZ6cWZzeDAtY3psYlhtVHFNWlVKU0JyaGJiUDlERGt5NXJ2V2xMN3hyQjQ1bXJ6QnJHM1RxN3lCMzlyWWo1Y2RfN19Nc3RTV3NkdGw4LVVhWEs5VWxBNWl0M01sZF9lc2VNQXgxVTh6T01aMUlxMHRfbGdxMXRUMEotN1dUaF8t0gHWAUFVX3lxTFBHWHVZR0RIYnNtckxqbVI4VHNFNHVwZjh1bExDbVU2Q05KTm82WGJPQU93TVhJLXFCbk9TWEtRUTZiRmVwclZwRjlvaE5MTF9ia2NfdXB5SmJBUEZHYVg0Uk9kQWFaYVlhY0huOVVPRm1YWHZQa3I0TnBwMWxTMXVYbUlWeWxGY1VwRG5IaWl1Nms1VllWSzQ2RUVnbUEtejliY3JFYklMTXN1TjhfcGM0MldTa0U2bkZJdEw3Ry1vUjNMYmZKN0FiOTVUYWdJazd2b2xZR0E?oc=5",
+   "title": "BSE shares log 9% gains after sharp hike in charges on options contracts - The New Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb2k3a3FBRUdsV2NhRDdGWXF5LWN1X21KUWdUTWZ1RUNzLVBwMUtRVWRGXzNiTXpiZm5KcVBmdVJKSjctU09fa1FzbUlIU0ExRWIwVkhkb0RJVklQT0h1WUQ3bHZOTGViY1FrQ2RSU0tuSmRMY2FpSFZDSEd4N2Q1UnB1ODJnWUlTTGVOTUFFWGFLUVRpWGRVb0lLWHgyMEUtUGVVdkhiUXdnbjM5VzVhQ1g3V0IwUXR0cE9CczFQMF9HblnSAdABQVVfeXFMT0JNOXBnR0sybVhvVFByOFVSaDVpd0hVaWtjaXRRRENiZTdpLUpLQ1FzRDhvbmlmR2kyMGw2V3c1Mm9pWFZfUk1Wb3ZoVGE1Nk8xTlBMMmNHV0gyOXMwbV9xNVBsUE1IcGxvZmJwU25XdmpobEpRc3A0R0JzNWJtY3NzQ1gtMkNPQWhVRHJqUUtsY1FzSmlVUWNfeVZ3bkp1ZWtOMDNoNko0bFRUeXFkRmFKaDkwUVNxYUN3cHl3MFUtb2RzV0tfVnY2UTJPS0cxTA?oc=5",
    "source": "Google News",
-   "date": "Thu, 10 Dec 2026 08:00:00 GMT"
-  },
-  {
-   "title": "BSE shares jump 60% in 2026, but brokerages still see up to 18% upside. What do they expect? - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOOHZORlNMOUJuanI0YmF1dEg0REhLUVlGdEdua3JtNWhLUHZ1RWFVMmhRWXZSWkktaHFidlpaY1AwYWFHVWxTTG1jUmF1cUVKRzFtX1NYT0ttOXJDeHVraEVqUjNZT0NNOHladHhmOG1ZOXd0M05xWVRubWp2Z2dfR2s5Z0p0OGhUeHplTkhlWlViM2hlbUwtZ3d5ZXhwZW9PLVVDSkdpZGtwUlZaNWlJT21ZOXktdEtLWWprSU81QlJUbDZKUHRjMkdlbHU0bTkxTU5mSm5ZejhxNVU3c3lNZlJlaFprRGVMU3J0bzBtVzdnUDjSAfgBQVVfeXFMTUNuQVlSYUZObjRRLXBmdU1OT0VLd1h4V1NRYVNvZVFpeXZUY1dTSmVYQjEwUklVZFA4N1htdGJYMlF1V1BZWTJaZUdpV0RVNDB5SEh5TmxhcEg1Q2tVNlNMMU1OYzRzQjBzVDU0Zzh1N01weml5X0prOVdQR3JiOWIxYmtUcjBueWFleDJ2ZlFrdlpQUUJEOEpIQUd3X0pLcTJvLTFYZXN1VTVONGd1elVqc1VxNEZQRDhoOGxjUlF5RnpQWHRiU0Y3Q19yNTh3SWRWR1h3TWJfOU80OW9ubWNFM1VKTjNxX1B4NXM2NEJCSTQ1S3FCakk?oc=5",
-   "source": "Google News",
-   "date": "Mon, 21 Dec 2026 06:53:35 GMT"
+   "date": "Sat, 19 Dec 2026 02:43:03 GMT"
   },
   {
    "title": "NSE shares fall after 9-day rally as IPO shareholder lock-in expiry frees 19 million shares - The Economic Times",
@@ -373,12 +367,6 @@
    "date": "Fri, 18 Dec 2026 03:52:24 GMT"
   },
   {
-   "title": "National Stock Exchange of Ind Share Price - Live NSE Stock Price & Chart - Upstox",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YampiQS1ZVEFBaF9PbU1mcGROYjRFQzBtVXY2M1FYY3U0Vm0xSmhrbjFfT1g0NXVuVC1FbDhZUVRNbWdiRUFqaHhOVm16dmxibHBINA?oc=5",
-   "source": "Google News",
-   "date": "Wed, 16 Dec 2026 08:50:33 GMT"
-  },
-  {
    "title": "Dabur India Share Price Today, Dabur India Stock Price Live NSE/BSE Updates - The Economic Times",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZkl2eFNDSHdSTGg0SHZreEoyUjEyNHQ1QjdWYkZ6d1pvaVJVeV9IYmp1b0U3OGlrTkhveTVnUVJKLUVsNFViazNKcjVydTF0NXZ0aHBJNm4tTllSRFhaRUNOcTh0a3lBNHZpMThfc3Z1cnpOQjZ3eUs5dUEtR19Td1lkdUJOUQ?oc=5",
    "source": "Google News",
@@ -397,6 +385,12 @@
    "date": "Tue, 15 Dec 2026 08:00:00 GMT"
   },
   {
+   "title": "South West Pinnacle gets NSE, BSE listing nod for 28.21 lakh shares - scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd20yVVl1N2tBSGtLS3llbWt6NG1rd3RsdGtFNmk1LXJzUHVMcGRrN0pXWEJTMWhhd3ZuN2ZiVURvNjhYTE4wX1NpTHJ0dzdudDBpQTBjbGcxdWI1TUp5ZGNOTnpKWlpRQ2pxNVkwQ2xxNlZPb3lzUXVDNF9KVnFRTW1FVmRMWjhOOGRvMFhxaWhFMjRINWlUWnVOZkJ0TVpTRFFTRml5RVRsYlNpUE5UM0lIU2hjLVRtdGZ3?oc=5",
+   "source": "Google News",
+   "date": "Sat, 19 Dec 2026 03:32:19 GMT"
+  },
+  {
    "title": "NSE SME stock with 1:10 stock split history jumps 5% despite weak trends on Dalal Street; do you own? - Livemint",
    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZFNvSHZERmJuZEIwWjVrLTFSSDRNZFFvdUh2NEdWNGltcjQxd1RTdllfNkx4QVFiZlNUZGlGb1FXNnZLTmlZV20tajcySmFxYm80d0lMWkIzdUc1cHRuVl8tQm1yS1k5Ry15T0paaDVnYjNuOTUxZ0p4QzRZMDRYT2lGTDRIWHdwZjlBWklITFZ1ZURPVEFGY1k4eS0xTDkwbFh2YkNNcXBvYUs3OXE3V0dJdDY2QVl6SVNZdnpsWEs2WTdXTDdWT0JwS3FBN25vY2tzWVl4YkpHYUpOblMxcmtrZzA0eGpIcTE1eW9EZmZJU0Qwa1lvR2xhZTnSAYICQVVfeXFMUGQ0VG1qZjBVYjJfQVFrbkJ3dVRIMEJ2MjhkNUhyVXJQTDJiLVJQa3BhR2RqLWVldVU4cklLbTl0aDg4SmZBWjVvNGZHN0EyRzhlTklYYWNBelo2YVVVTlE0eWMzLXowZmNIN1F6ZHFJZ19OOFc0LW1ZNVVOV2o5RVBTQXZ6SmNFWEpNNjFKT3ZUUElpNmdrT0lPc2VyVDJocjZsd1FRTV8wUU0xVWQtYjdjVU5XbzJQaFYtQVlPbjUyMmFESWI4S0VxTUQxTUR1blc3UWNOZWJsRG9nb0cyQ3ZkQjdOTDdOT0x1UFlibGw2YWVYcFFDRl9YSFVJOS1aR1JB?oc=5",
    "source": "Google News",
@@ -407,6 +401,12 @@
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSlZIVkhkaHJ3UFNlR1gzVmV5WTNwRVljdlZEeDQyUjdvTTJlal9MejItcGozTXRSd0NYaUdMQ3g4R2l0YnBZWUhDbEdWUjZQSDRLUFlWSEhHVlhTYW5mdjlGMU1XWUlqT1Jta0lodVV5cTh5d3dVVmFrdW1GM191OGVHTkFKQlBqZWI4dzVHODRWbFN1bUt1WmZtaW5Kd3pwcm9EWGZlYmxENnZKMEl1djhVZ1dTUUMxdmpLTkNaZTBjOWM4Mm5v0gHMAUFVX3lxTFBGeG9ENXVHb2haMnQ5dUVjZ3c5RFBibWN4QUpOUk5rNzNLVS1VX3JsaHRvMmhhOXJtZGV2SXprTDI0aXVmNW10MnlrWTBZd2pHdHRwRE02bzFGcW1yN3NnS05jd29GbFdvYlZHOXQwTnNvenJ4MXBDSVZzanFnd3RvdWJLdXVCcldEeDdCSnIzeFh5cVdPbkVQR1JPYjRhOF9jMmpxRjZvWk4xMGM5T09xeDlPaXkzb3U1ck9na3hqcVduSVdoOUZ2MXFZcA?oc=5",
    "source": "Google News",
    "date": "Fri, 18 Dec 2026 04:16:56 GMT"
+  },
+  {
+   "title": "Atomberg Technologies IPO subscribed 132 times: Check allotment status on NSE, BSE, MUFG Intime - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPTHRvdmkyOUgyZmQ1MzVYZlFTelBlb1JLb2l5eUxoZGFaSWU5YVdlOVR2NUtrWGVGRnVYRzQtT2xORDlLRFh0dFhBZEVGS0VyMDFPR2hEa0twNk5Yc1VYOHRTYk00eDdXUWJKOXN4Z1BhYUUtTW9pbWI5NTlhaF9nLUJfaEZyZmVsaXljeTRSTGxpZjlDTURpX3BCMzlrN2FrcEI4aTliZ2tPQzN4b1NpOHpoNnotR1N1M1MtQ3U3UExfY3N2OTB4ZklCMS1MY3lhYWJlcU9FeXBCM1M5WEduNDNFUGgwRXlTZS13VmZxdUo5emZNcWxR0gH8AUFVX3lxTE12dl9haTUtd3dZeHJ6OVNCZVRNak1ZMkQwT0JTWjhyOHV1Rk5lRU9zVlNPQVNsZkFZRE9DQmxwZkJCMVNCWmZaNmtiQi1WUEZ4YnQ3ZldiWFFSNFBsS0VxZnZSdnFRaWdQbFJhcnZZSGl6THVONkFhcVZiVUk0UW96YlhlazZyQ0o4eE1IT005eXJtZEN0Y25iVjE4RGVoZlZsMGU0eHh5cUtOczc1Q0pSbWxYTU5pWUYxUjQ1WkxwSERYNUtGQnVWb09DUWxWRUYwYnpIaVAzTl80YTNFNEl5b0JlWEpuUktPTHVyNGtyWVZNU1NZclVXZEd1Sg?oc=5",
+   "source": "Google News",
+   "date": "Wed, 16 Dec 2026 02:39:09 GMT"
   }
  ],
  "circulars": [
@@ -447,16 +447,16 @@
    "date": "Thu, 10 Dec 2026 08:00:00 GMT"
   },
   {
-   "title": "Concord Control Systems publishes postal ballot notice for BSE, NSE listing - scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMmpBX1FHMmpkTE43a1ZPSUZycDA0aTA4aF80WTJ1SnhiRDFydlZPbzNWcGlEd1ctZk1QU2lsTzZIbkxvbWtfMFN0LWc1R05oajRRNVBEZmdpM2V4elAzOFRfSDZLbHkzamxQLU5zb3RvNWJDRE9HaDUzMVJVbXpRSnFTRzlTRHV6WWVWNTMtTmZXVU9aUjhoU3VtaFQ2aWRoQ2hzeWkyLXlpVFVPLWFpd3I5TVJNdWZkQnRxdUZIZFFqWWdsNy1jUw?oc=5",
-   "source": "NSE circulars",
-   "date": "Sat, 19 Dec 2026 08:20:02 GMT"
-  },
-  {
    "title": "NSE to introduce F&O contracts in Cupid, Groww, Lenskart and 4 other stocks - Moneycontrol.com",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON1Qwai14RVNUSC1YRzR4YXVKTU8zd29Ea3R2b3Q5Sld6SG5hQU5BYnlES2M2aElNb3lNZGZSSU1wd3VPdnZNWlhveUVWNmhiRHpHYkJnTmxGYXJyTUF1R0padWZ3Vl8tSkFPbkZXcHMyVDFtQWViaUhic0NxNVVOTUFEOFNtUEpvUEpMclF5eC1kS3BFQmQ2ZXpCamVCcEU5SUdrUUEtMmRQWWJ0M09uR2lvOUMyR1dnQjhGSnBQNE5mU2xpWkNVaGE5anUzLTRZckh2adIB2gFBVV95cUxQX3JqN1g4WE9nSHhjajJpYlJWb2daSjZBb2diUE9BZkZlTHEybWl5WGd2aUNUa3BIbHU2S1V4b055ZE9PV3Y3UG90cW1NS1RMLVU5UzhCR0JUNTNQcnB4ak1NMWsyMUJaX3NENTlBUHJsN3ZxS1F4TEVFOE1aMVFMdmI0WGNLTTBRQ2pRYm4tN3VzQTg4UlB5Nk1pdmpKak9PTmZvZjU4X3JwdXJiSUhYZXVuc1owOXNLeTBBZ1BBbUluQ19XczYweWtWRWxsTTd1RTgtdGRzbWZrZw?oc=5",
    "source": "NSE circulars",
    "date": "Wed, 09 Dec 2026 08:00:00 GMT"
+  },
+  {
+   "title": "MIC Electronics Submits EGM Corrigendum Publications Following NSE Observations - scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVnRtTVVVOWpSNnNTMjB0SVIyOUY4c2V3eS01a2JzQ052TnBUSUtaMWl0Rk1fVHlaMG0tTXRFVk04eWlFSTh5NkFvdFVXNWp2OHozWWVadGhrdGI0NEpaaGxPYk02bldLVjQ2bHcxTjZpN1NYelVBQ2xPYzJBV01NR3ZfV2F0N25GemhXSC1RQWVSb1I1eVluTnBoM1ZBMWRzMk5PNlBMUWpNcHVuaUtLZk16X0kzMjJ6WjVaQ3JfZGRfR083X0x3Vkg3UDk2QWdOd2hTU0U3QTVXbVNmVUIwcWsxcWNxb0ZVZTB1WFRfdw?oc=5",
+   "source": "NSE circulars",
+   "date": "Sat, 19 Dec 2026 00:17:44 GMT"
   },
   {
    "title": "Cupid Shares Extend 13% Three-Day Decline Ahead of F&O Inclusion on 30 December 2026 After 500% Annual Rally - Kotak Neo",
@@ -469,12 +469,6 @@
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORkN3SEFvejgwTk95YUhQam1zdTdtdzRMVThtaUlmdjNIY0ZBU0ZsQUFYNThpMFl4LW5pVjluY01IUldmWDNpeWZaVlN3NTRqSE9SV3NlelFDc1M1T25oRVJxMDFlLXdaQ1pIeTRYbjJFdlcxRko0YUF5UGg4ZDFULW9WdG9keXhDbjBKeFpVNV9SZzJqdHBKUTdRNm1VS080N21LaEVaaG13eVRiNVRMaXhlanU1UUtmelh5eFowbi1LbWxLZmRxR0loQTVDUQ?oc=5",
    "source": "NSE circulars",
    "date": "Wed, 09 Dec 2026 09:48:00 GMT"
-  },
-  {
-   "title": "MIC Electronics Submits EGM Corrigendum Publications Following NSE Observations - scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVnRtTVVVOWpSNnNTMjB0SVIyOUY4c2V3eS01a2JzQ052TnBUSUtaMWl0Rk1fVHlaMG0tTXRFVk04eWlFSTh5NkFvdFVXNWp2OHozWWVadGhrdGI0NEpaaGxPYk02bldLVjQ2bHcxTjZpN1NYelVBQ2xPYzJBV01NR3ZfV2F0N25GemhXSC1RQWVSb1I1eVluTnBoM1ZBMWRzMk5PNlBMUWpNcHVuaUtLZk16X0kzMjJ6WjVaQ3JfZGRfR083X0x3Vkg3UDk2QWdOd2hTU0U3QTVXbVNmVUIwcWsxcWNxb0ZVZTB1WFRfdw?oc=5",
-   "source": "NSE circulars",
-   "date": "Sat, 19 Dec 2026 00:17:44 GMT"
   },
   {
    "title": "United Breweries NSE:UBL Duplicate Share Certificate Notice Dec 2026 - Kalkine India",
@@ -615,16 +609,16 @@
    "date": "Sat, 19 Dec 2026 11:29:00 GMT"
   },
   {
-   "title": "Nahar Capital NAHARCAP Physical Share Dematerialisation Notice - Kalkine India",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc2YyMnV4ODgtZjdxY2w2RDRtODRNTUotU3c2bm1taURObWFnZWp1cm9UWjBnYTBSZ2xZMkV3LVZXMXFpNXR6NlY3MDVTUnBHN1lHWUZ6MVhVQUJHakVPQ3ZWMWh1bU1FMnFlXzlGNnN5OGRneG8wUWNXcHpCOHdxbncwTTRrWDZiSEw1ZWRQZFdHYllTMVdDMTZpT0lzS2d0ZkRBT29hZE1od0JRc1k4WVNiTHBWWU9tR1hHdkR4LWo5elRJZksxemZBZlJyUGdkR3JV?oc=5",
-   "source": "NSE circulars",
-   "date": "Wed, 16 Dec 2026 11:00:00 GMT"
-  },
-  {
    "title": "Interarch Building Solutions (NSE:INTERARCH) Gets Further Tax Show Cause Notice of ₹24.20 Crore - Kalkine India",
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZ1RWV1QwelRJVkFCVEFKTzl2djBkcnAtQmZZVjRSRkRPWkRMT3RpVUJaRjdBcDVpek44SjhKS3NtbC1TOEV3emx4Q2s4c05FUGhnQXBpVS0tTmlSYjZrYzExMnNKQWF1eDA5U1ZabXIzem5rbG1iaWlMbVhCUzBRZldsZXdKOU9QS3NkMEI4UWV3RzdPcDBuN2VPdU5tZkRzSU0tUTl5NFh6YktlMUQzbWV5OXBic2pCeTlFdTZQRFF2WkYwaUtDSFkzVnJ4N2ZFbTQ4U1UtMUF6Rm9CaEV3TlpHM21paFJJd21PR19IUzQwcm9xQTlR?oc=5",
    "source": "NSE circulars",
    "date": "Mon, 21 Dec 2026 11:08:00 GMT"
+  },
+  {
+   "title": "Nahar Capital NAHARCAP Physical Share Dematerialisation Notice - Kalkine India",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc2YyMnV4ODgtZjdxY2w2RDRtODRNTUotU3c2bm1taURObWFnZWp1cm9UWjBnYTBSZ2xZMkV3LVZXMXFpNXR6NlY3MDVTUnBHN1lHWUZ6MVhVQUJHakVPQ3ZWMWh1bU1FMnFlXzlGNnN5OGRneG8wUWNXcHpCOHdxbncwTTRrWDZiSEw1ZWRQZFdHYllTMVdDMTZpT0lzS2d0ZkRBT29hZE1od0JRc1k4WVNiTHBWWU9tR1hHdkR4LWo5elRJZksxemZBZlJyUGdkR3JV?oc=5",
+   "source": "NSE circulars",
+   "date": "Wed, 16 Dec 2026 11:00:00 GMT"
   },
   {
    "title": "UTI AMC (NSE:UTIAMC) Special Window for Physical Share Re-lodgement - Kalkine India",
@@ -649,6 +643,12 @@
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWm9IQ21pZzBreHZGb2Z0X0dUS0pOQzBDbVR2M0xkTV9iZmo0YXU1aThEckRoeUxRekRDbHpvNU9GMzh4SXlsSXVTdzIxOTI5UzVMWVJOeGdMVVhsbWdKWE9hcWZXd1JiNWNCcHp3RlJaOV9ZUkV6M01xak9VcWFVUUxRblZfOTdRUkJQbUY2bGR0XzhaUE9yYzBzZTlub0NLOTF3R0RQaEJkOVAxbF9rWVJSdzRRdC10TVRTSTQ1amstaUZLclN0NUxySXdQVVdsQnJXWEotRmhWQmhwcktKSnM0Qjg?oc=5",
    "source": "NSE circulars",
    "date": "Tue, 15 Dec 2026 11:49:00 GMT"
+  },
+  {
+   "title": "Go Digit General Insurance (NSE:GODIGIT) Arbitration Notice - Kalkine India",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPV1F5Nm93T0JUYTktQWVCRXZfUEkyWXdlcmdWVnBWTWJzbFRHZ2MwcWVoblNUbFR4QUZMSVllYUxhQ0hxVUhHeG56eVFmcVU3bDByZTJtYmpqeTZ2LXBORFdUOUg3R01CUHNtWkktZXk3M0hyZHJnbTl2TkNsT18teGtMWE5Sc3AtbFhzLXQ0Y1poUWNWQkdyWmI4OHBqTURoV0ZLelJNNkh0aWRkMHM2QU02bWI5UVlJNWd2dVdkODNEVHJHUkNyYS1ZdVo5MzZ6dWVQQU5FbmMzR0hvYlBQZWJkRTk?oc=5",
+   "source": "NSE circulars",
+   "date": "Fri, 11 Dec 2026 13:30:00 GMT"
   }
  ]
 }
