@@ -15323,10 +15323,10 @@
     "electricity": 1.13,
     "natgas": 852.94
    },
-   "rfq_turnover": 5139.22,
-   "rfq_trades": 15304,
+   "rfq_turnover": 13907.66,
+   "rfq_trades": 15249,
    "obpp_turnover": null,
-   "egr_turnover": 0.0,
+   "egr_turnover": 0.0259,
    "nse_fo": 10195229.81,
    "bse_fo": 22111585.89,
    "share_cm": 90.55,
@@ -15363,10 +15363,10 @@
     "electricity": 0.9,
     "natgas": 3153.64
    },
-   "rfq_turnover": 5139.22,
-   "rfq_trades": 15304,
+   "rfq_turnover": 13907.66,
+   "rfq_trades": 15249,
    "obpp_turnover": null,
-   "egr_turnover": 0.0,
+   "egr_turnover": 0.0259,
    "nse_fo": 10621103.04,
    "bse_fo": 87198362.05,
    "share_cm": 90.52,
@@ -15403,10 +15403,10 @@
     "electricity": 0.69,
     "natgas": 11281.78
    },
-   "rfq_turnover": 5139.22,
-   "rfq_trades": 15304,
+   "rfq_turnover": 13907.66,
+   "rfq_trades": 15249,
    "obpp_turnover": null,
-   "egr_turnover": 0.0,
+   "egr_turnover": 0.0259,
    "nse_fo": 19954360.04,
    "bse_fo": 2828178.88,
    "share_cm": 92.2,
@@ -15443,10 +15443,10 @@
     "electricity": 0.58,
     "natgas": 223273.25
    },
-   "rfq_turnover": 5139.22,
-   "rfq_trades": 15304,
+   "rfq_turnover": 13907.66,
+   "rfq_trades": 15249,
    "obpp_turnover": null,
-   "egr_turnover": 0.0,
+   "egr_turnover": 0.0259,
    "nse_fo": 26297638.88,
    "bse_fo": 3146465.61,
    "share_cm": 90.77,
@@ -15460,6 +15460,46 @@
    "_errors": {
     "mcx": "MCX 2026-12-21: HTTP 403"
    }
+  },
+  "2026-12-22": {
+   "nse_cm": 107238.0,
+   "nse_stk_fut": 111964.495195455,
+   "nse_idx_fut": 18274.88085605,
+   "nse_fut": 130239.37605150501,
+   "nse_stk_optp": 659360.2115953999,
+   "nse_idx_optp": 83504428.3846266,
+   "nse_optp": 84163788.596222,
+   "bse_cm": 9318.3957273,
+   "bse_stk_fut": 0.04724675,
+   "bse_idx_fut": 195.02688035,
+   "bse_fut": 195.0741271,
+   "bse_stk_optp": 0.0,
+   "bse_idx_optp": 5298528.42063965,
+   "bse_optp": 5298528.42063965,
+   "nse_com": 6990.4911404,
+   "cx_nse": {
+    "gold10g": 0.74,
+    "crude": 3220.5,
+    "electricity": 0.28,
+    "natgas": 116.91
+   },
+   "rfq_turnover": 13907.66,
+   "rfq_trades": 15249,
+   "obpp_turnover": null,
+   "egr_turnover": 0.0259,
+   "_errors": {
+    "mcx": "MCX 2026-12-22: HTTP 403"
+   },
+   "nse_fo": 84294027.97,
+   "bse_fo": 5298723.49,
+   "share_cm": 92.01,
+   "share_stk_fut": 100.0,
+   "share_idx_fut": 98.94,
+   "share_fut": 99.85,
+   "share_stk_optp": 100.0,
+   "share_idx_optp": 94.03,
+   "share_optp": 94.08,
+   "share_fo": 94.09
   }
  }
 }
