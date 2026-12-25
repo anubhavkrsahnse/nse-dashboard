@@ -15540,6 +15540,46 @@
    "_errors": {
     "mcx": "MCX 2026-12-23: HTTP 403"
    }
+  },
+  "2026-12-24": {
+   "nse_cm": 93685.94,
+   "nse_stk_fut": 293315.16580685,
+   "nse_idx_fut": 28264.61556935,
+   "nse_fut": 321579.78137620003,
+   "nse_stk_optp": 617326.9179714652,
+   "nse_idx_optp": 11576457.784660475,
+   "nse_optp": 12193784.702631941,
+   "bse_cm": 8963.0531661,
+   "bse_stk_fut": 0.117244,
+   "bse_idx_fut": 222.034369725,
+   "bse_fut": 222.151613725,
+   "bse_stk_optp": 0.48075375,
+   "bse_idx_optp": 79511291.16817012,
+   "bse_optp": 79511291.64892387,
+   "nse_com": 2141.65607055,
+   "cx_nse": {
+    "gold10g": 1.01,
+    "crude": 2110.9,
+    "electricity": 0.38,
+    "natgas": 29.37
+   },
+   "rfq_turnover": 9832.78,
+   "rfq_trades": 16970,
+   "obpp_turnover": null,
+   "egr_turnover": 0.0178,
+   "_errors": {
+    "mcx": "MCX 2026-12-24: HTTP 403"
+   },
+   "nse_fo": 12515364.48,
+   "bse_fo": 79511513.8,
+   "share_cm": 91.27,
+   "share_stk_fut": 100.0,
+   "share_idx_fut": 99.22,
+   "share_fut": 99.93,
+   "share_stk_optp": 100.0,
+   "share_idx_optp": 12.71,
+   "share_optp": 13.3,
+   "share_fo": 13.6
   }
  }
 }
