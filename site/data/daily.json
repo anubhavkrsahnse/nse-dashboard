@@ -15567,9 +15567,6 @@
    "rfq_trades": 16970,
    "obpp_turnover": null,
    "egr_turnover": 0.0178,
-   "_errors": {
-    "mcx": "MCX 2026-12-24: HTTP 403"
-   },
    "nse_fo": 12515364.48,
    "bse_fo": 79511513.8,
    "share_cm": 91.27,
@@ -15579,7 +15576,10 @@
    "share_stk_optp": 100.0,
    "share_idx_optp": 12.71,
    "share_optp": 13.3,
-   "share_fo": 13.6
+   "share_fo": 13.6,
+   "_errors": {
+    "mcx": "MCX 2026-12-24: HTTP 403"
+   }
   }
  }
 }
