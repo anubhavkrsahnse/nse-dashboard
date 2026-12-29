@@ -15483,10 +15483,10 @@
     "electricity": 0.28,
     "natgas": 116.91
    },
-   "rfq_turnover": 9832.78,
-   "rfq_trades": 16970,
+   "rfq_turnover": 4155.67,
+   "rfq_trades": 39780,
    "obpp_turnover": null,
-   "egr_turnover": 0.0178,
+   "egr_turnover": 0.0,
    "nse_fo": 84294027.97,
    "bse_fo": 5298723.49,
    "share_cm": 92.01,
@@ -15523,10 +15523,10 @@
     "electricity": 0.46,
     "natgas": 23.1
    },
-   "rfq_turnover": 9832.78,
-   "rfq_trades": 16970,
+   "rfq_turnover": 4155.67,
+   "rfq_trades": 39780,
    "obpp_turnover": null,
-   "egr_turnover": 0.0178,
+   "egr_turnover": 0.0,
    "nse_fo": 13124820.71,
    "bse_fo": 27060484.34,
    "share_cm": 91.69,
@@ -15563,10 +15563,10 @@
     "electricity": 0.38,
     "natgas": 29.37
    },
-   "rfq_turnover": 9832.78,
-   "rfq_trades": 16970,
+   "rfq_turnover": 4155.67,
+   "rfq_trades": 39780,
    "obpp_turnover": null,
-   "egr_turnover": 0.0178,
+   "egr_turnover": 0.0,
    "nse_fo": 12515364.48,
    "bse_fo": 79511513.8,
    "share_cm": 91.27,
@@ -15580,6 +15580,60 @@
    "_errors": {
     "mcx": "MCX 2026-12-24: HTTP 403"
    }
+  },
+  "2026-12-25": {
+   "rfq_turnover": 4155.67,
+   "rfq_trades": 39780,
+   "obpp_turnover": null,
+   "egr_turnover": 0.0,
+   "_errors": {
+    "nse_cm": "https://archives.nseindia.com/archives/equities/mkt/MA251226.csv -> HTTP 404",
+    "nse_fo": "https://archives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261225_F_0000.csv.zip -> HTTP 404",
+    "bse_cm": "BSE CM bhavcopy 2026-12-25: zero total",
+    "bse_fo": "BSE FO bhavcopy 2026-12-25: zero total (holiday?)",
+    "nse_com": "NSE COM 2026-12-25: https://nsearchives.nseindia.com/content/com/BhavCopy_NSE_CO_0_0_0_20261225_F_0000.csv.zip -> HTTP 404",
+    "mcx": "MCX 2026-12-25: HTTP 403"
+   }
+  },
+  "2026-12-28": {
+   "nse_cm": 85315.14,
+   "nse_stk_fut": 278999.427623415,
+   "nse_idx_fut": 28005.30868075,
+   "nse_fut": 307004.73630416504,
+   "nse_stk_optp": 648580.1064640048,
+   "nse_idx_optp": 31108977.279399976,
+   "nse_optp": 31757557.385863982,
+   "bse_cm": 7111.8881181,
+   "bse_stk_fut": 0.0639,
+   "bse_idx_fut": 184.73089025,
+   "bse_fut": 184.79479024999998,
+   "bse_stk_optp": 0.535731,
+   "bse_idx_optp": 3239230.75194805,
+   "bse_optp": 3239231.28767905,
+   "nse_com": 3601.63763385,
+   "cx_nse": {
+    "gold10g": 1.15,
+    "crude": 3536.14,
+    "electricity": 0.88,
+    "natgas": 63.47
+   },
+   "rfq_turnover": 4155.67,
+   "rfq_trades": 39780,
+   "obpp_turnover": null,
+   "egr_turnover": 0.0,
+   "_errors": {
+    "mcx": "MCX 2026-12-28: HTTP 403"
+   },
+   "nse_fo": 32064562.12,
+   "bse_fo": 3239416.08,
+   "share_cm": 92.31,
+   "share_stk_fut": 100.0,
+   "share_idx_fut": 99.34,
+   "share_fut": 99.94,
+   "share_stk_optp": 100.0,
+   "share_idx_optp": 90.57,
+   "share_optp": 90.74,
+   "share_fo": 90.82
   }
  }
 }
