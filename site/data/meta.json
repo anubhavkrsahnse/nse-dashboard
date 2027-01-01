@@ -1,16 +1,13 @@
 {
- "updated_utc": "2026-12-31T23:59:01Z",
- "last_trading_day": "2026-12-30",
+ "updated_utc": "2027-01-01T22:23:34Z",
+ "last_trading_day": "2026-12-31",
  "recent_fetch_errors": {
-  "2026-12-24": {
-   "mcx": "MCX 2026-12-24: HTTP 403"
-  },
   "2026-12-25": {
    "nse_cm": "https://archives.nseindia.com/archives/equities/mkt/MA251226.csv -> HTTP 404",
-   "nse_fo": "https://archives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261225_F_0000.csv.zip -> HTTP 404",
+   "nse_fo": "File is not a zip file",
    "bse_cm": "BSE CM bhavcopy 2026-12-25: zero total",
    "bse_fo": "BSE FO bhavcopy 2026-12-25: zero total (holiday?)",
-   "nse_com": "NSE COM 2026-12-25: https://nsearchives.nseindia.com/content/com/BhavCopy_NSE_CO_0_0_0_20261225_F_0000.csv.zip -> HTTP 404",
+   "nse_com": "NSE COM 2026-12-25: File is not a zip file",
    "mcx": "MCX 2026-12-25: HTTP 403"
   },
   "2026-12-28": {
@@ -21,6 +18,9 @@
   },
   "2026-12-30": {
    "mcx": "MCX 2026-12-30: HTTP 403"
+  },
+  "2026-12-31": {
+   "mcx": "MCX 2026-12-31: HTTP 403"
   }
  },
  "segments": {
