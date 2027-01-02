@@ -15586,20 +15586,6 @@
     "mcx": "MCX 2026-12-24: HTTP 403"
    }
   },
-  "2026-12-25": {
-   "rfq_turnover": 2531.16,
-   "rfq_trades": 26056,
-   "obpp_turnover": null,
-   "egr_turnover": 0.0176,
-   "_errors": {
-    "nse_cm": "https://archives.nseindia.com/archives/equities/mkt/MA251226.csv -> HTTP 404",
-    "nse_fo": "File is not a zip file",
-    "bse_cm": "BSE CM bhavcopy 2026-12-25: zero total",
-    "bse_fo": "BSE FO bhavcopy 2026-12-25: zero total (holiday?)",
-    "nse_com": "NSE COM 2026-12-25: File is not a zip file",
-    "mcx": "MCX 2026-12-25: HTTP 403"
-   }
-  },
   "2026-12-28": {
    "nse_cm": 85315.14,
    "nse_stk_fut": 278999.427623415,
@@ -15746,9 +15732,6 @@
    "rfq_trades": 26056,
    "obpp_turnover": null,
    "egr_turnover": 0.0176,
-   "_errors": {
-    "mcx": "MCX 2026-12-31: HTTP 403"
-   },
    "nse_fo": 11013129.45,
    "bse_fo": 97355823.88,
    "share_cm": 92.83,
@@ -15758,7 +15741,50 @@
    "share_stk_optp": 100.0,
    "share_idx_optp": 9.89,
    "share_optp": 10.11,
-   "share_fo": 10.16
+   "share_fo": 10.16,
+   "_errors": {
+    "mcx": "MCX 2026-12-31: HTTP 403"
+   }
+  },
+  "2027-01-01": {
+   "nse_cm": 73679.15,
+   "nse_stk_fut": 34609.17494941,
+   "nse_idx_fut": 5970.9726024,
+   "nse_fut": 40580.14755181,
+   "nse_stk_optp": 264276.52812134003,
+   "nse_idx_optp": 18086984.878474474,
+   "nse_optp": 18351261.406595815,
+   "bse_cm": 5559.4691148,
+   "bse_stk_fut": 0.0,
+   "bse_idx_fut": 111.536132,
+   "bse_fut": 111.536132,
+   "bse_stk_optp": 0.022824,
+   "bse_idx_optp": 2938825.879287625,
+   "bse_optp": 2938825.9021116253,
+   "nse_com": 1639.4814639,
+   "cx_nse": {
+    "gold10g": 0.12,
+    "crude": 1629.63,
+    "electricity": 0.23,
+    "natgas": 9.5
+   },
+   "rfq_turnover": 2531.16,
+   "rfq_trades": 26056,
+   "obpp_turnover": null,
+   "egr_turnover": 0.0176,
+   "_errors": {
+    "mcx": "MCX 2027-01-01: HTTP 403"
+   },
+   "nse_fo": 18391841.55,
+   "bse_fo": 2938937.44,
+   "share_cm": 92.98,
+   "share_stk_fut": 100.0,
+   "share_idx_fut": 98.17,
+   "share_fut": 99.73,
+   "share_stk_optp": 100.0,
+   "share_idx_optp": 86.02,
+   "share_optp": 86.2,
+   "share_fo": 86.22
   }
  }
 }
